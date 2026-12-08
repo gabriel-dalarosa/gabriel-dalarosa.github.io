@@ -1,9 +1,10 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-BR" data-theme="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Gabriel Dalarosa</title>
+<script>try{var t=localStorage.getItem("tema");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -39,6 +40,8 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--ink);outline-offset
 .nav ul{display:flex;flex-wrap:wrap;gap:4px 18px;list-style:none;margin:0;padding:0;font-size:15px;font-weight:600}
 .nav ul a{text-decoration:none;color:var(--slate);padding:10px 0;display:inline-block}
 .nav ul a:hover{color:var(--ink)}
+.themebtn{font:inherit;font-size:14px;font-weight:700;color:var(--ink);background:transparent;border:1.5px solid var(--line);border-radius:999px;padding:6px 14px;min-height:36px;cursor:pointer}
+.themebtn:hover{border-color:var(--ink)}
 </style>
 <header class="band nav wrap">
   <a class="brand" href="#inicio">Gabriel Dalarosa</a>
@@ -49,6 +52,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--ink);outline-offset
       <li><a href="#trajetoria">Trajetória</a></li>
       <li><a href="#contanota">Contanota</a></li>
       <li><a href="#contato">Contato</a></li>
+      <li><button class="themebtn" type="button" id="theme">Modo claro</button></li>
     </ul>
   </nav>
 </header>
@@ -291,6 +295,10 @@ footer{font-size:14px}
     {t:"Contábil e planilhas",c:["Domínio","Google Sheets","Excel"]}
   ];
   document.getElementById("tools").innerHTML=tools.map(g=>`<div class="tool"><h3>${esc(g.t)}</h3><div class="chips">${g.c.map(x=>`<span>${esc(x)}</span>`).join("")}</div></div>`).join("");
+  const tb=document.getElementById("theme"),root=document.documentElement;
+  const label=()=>{tb.textContent=root.dataset.theme==="light"?"Modo escuro":"Modo claro"};
+  label();
+  tb.addEventListener("click",()=>{root.dataset.theme=root.dataset.theme==="light"?"dark":"light";label();try{localStorage.setItem("tema",root.dataset.theme)}catch(e){}});
   const btn=document.getElementById("copy"),msg=document.getElementById("copymsg");
   btn.addEventListener("click",async()=>{
     try{await navigator.clipboard.writeText("gabriel@upflow.dev.br");msg.textContent="E-mail copiado."}
