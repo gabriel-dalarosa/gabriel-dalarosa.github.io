@@ -1,7 +1,302 @@
 <!DOCTYPE html>
-<html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gabriel Dalarosa</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday-professional: a personal site for recruiters and consulting clients, calm and exact
+   IDEA a bill of materials (árvore de composição): the person as the finished product, skills as components
+   PICTURE a full-width BOM tree: yellow level-0 item, four level-1 components, numbered level-2 parts
+   COLOUR white ground, ink #101418, slate text, one yellow slab (#ffd84a) on the root item only; night #101418
+   TYPE Manrope 800 display + Manrope text
+   LAYOUT title across the top with contact box on its right, tree full width beneath; phone: title, tree, contact */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#101418);--ink:light-dark(#101418,#eef1f4);--slate:light-dark(#4b5563,#a9b2bd);--line:light-dark(#d5dbe2,#2c343e);--panel:light-dark(#f3f5f7,#171c23);--yel:#ffd84a;--yink:#101418}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Manrope,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+.band{padding-block:clamp(32px,5vw,72px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin-inline:auto}
+h1,h2,h3{margin:0;letter-spacing:-.02em;line-height:1.08;text-wrap:balance}
+h2{font-size:clamp(28px,3.4vw,40px);font-weight:800}
+h3{font-size:19px;font-weight:700;line-height:1.3}
+p{margin:0}
+a{color:inherit;text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:6px}
+.muted{color:var(--slate)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
 <body>
-<h1>GBTX Profile</h1>
-<p>I'm hosted with GitHub Pages.</p>
+
+<style>
+.nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px;padding-top:20px;padding-bottom:0}
+.brand{font-weight:800;font-size:17px;text-decoration:none}
+.nav ul{display:flex;flex-wrap:wrap;gap:4px 18px;list-style:none;margin:0;padding:0;font-size:15px;font-weight:600}
+.nav ul a{text-decoration:none;color:var(--slate);padding:10px 0;display:inline-block}
+.nav ul a:hover{color:var(--ink)}
+</style>
+<header class="band nav wrap">
+  <a class="brand" href="#inicio">Gabriel Dalarosa</a>
+  <nav aria-label="Seções">
+    <ul>
+      <li><a href="#estrutura">Competências</a></li>
+      <li><a href="#ajuda">Como ajudo</a></li>
+      <li><a href="#trajetoria">Trajetória</a></li>
+      <li><a href="#contanota">Contanota</a></li>
+      <li><a href="#contato">Contato</a></li>
+    </ul>
+  </nav>
+</header>
+
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:end;padding-bottom:28px}
+.hero h1{font-size:clamp(44px,7vw,80px);font-weight:800;line-height:1}
+.role{font-size:clamp(19px,2vw,23px);font-weight:700;margin-top:14px;line-height:1.35}
+.pitch{margin-top:16px;max-width:62ch;color:var(--slate);font-size:17px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px 22px}
+.card dl{margin:0;display:grid;gap:12px}
+.card dt{font-size:13px;color:var(--slate);font-weight:600}
+.card dd{margin:2px 0 0;font-weight:700;overflow-wrap:anywhere}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:10px;font:inherit;font-weight:700;font-size:15px;text-decoration:none;cursor:pointer;border:1.5px solid var(--ink);background:var(--ink);color:var(--bg)}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn:hover{filter:brightness(1.15)}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr);align-items:start}}
+</style>
+<section class="band wrap" id="inicio" style="padding-top:28px;padding-bottom:0">
+  <div class="hero">
+    <div>
+      <h1>Gabriel Dalarosa</h1>
+      <p class="role">Analista de Sistemas ERP · Fiscal, Tributário e PCP · Desenvolvimento e IA</p>
+      <p class="pitch">Trabalho onde a regra de negócio encontra o sistema. Transformo rotinas fiscais, tributárias e de produção em processos e software que funcionam no dia a dia, e converso com a operação e com o time de desenvolvimento na mesma língua.</p>
+    </div>
+    <aside class="card" aria-label="Contato rápido">
+      <dl>
+        <div><dt>E-mail</dt><dd>gabriel@upflow.dev.br</dd></div>
+        <div><dt>Base</dt><dd>São José dos Pinhais, PR</dd></div>
+        <div><dt>Disponível para</dt><dd>Vagas e consultoria PJ</dd></div>
+      </dl>
+      <div class="btns">
+        <a class="btn" href="mailto:gabriel@upflow.dev.br">Enviar e-mail</a>
+        <a class="btn ghost" href="https://www.linkedin.com/in/gabrieldalarosa" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<style>
+.bom{margin-top:8px}
+.bomhead{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 20px;font-size:14px;color:var(--slate);border-top:2px solid var(--ink);padding-top:10px;margin-bottom:16px}
+.bomhead strong{color:var(--ink)}
+.root{background:var(--yel);color:var(--yink);border-radius:14px;padding:18px 22px;display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 18px}
+.root .code{font-weight:800;font-size:15px;white-space:nowrap}
+.root .name{font-weight:800;font-size:clamp(22px,2.6vw,30px);letter-spacing:-.02em}
+.root .desc{font-weight:600;font-size:15px}
+.lvl1{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:0}
+.comp{position:relative;margin-top:30px;border:1.5px solid var(--ink);border-radius:14px;padding:16px 18px 18px;background:var(--bg)}
+.comp::before{content:"";position:absolute;left:28px;top:-31px;width:2px;height:30px;background:var(--ink)}
+.comp .n{font-size:13px;font-weight:700;color:var(--slate)}
+.comp h3{margin-top:2px}
+.parts{list-style:none;margin:12px 0 0 6px;padding:0 0 0 16px;border-left:2px solid var(--line)}
+.parts li{position:relative;padding:5px 0;font-size:15px;line-height:1.4}
+.parts li::before{content:"";position:absolute;left:-16px;top:16px;width:12px;height:2px;background:var(--line)}
+.parts b{font-weight:700;color:var(--slate);font-size:13px;margin-right:6px;white-space:nowrap}
+.bomnote{margin-top:14px;font-size:14px}
+@media(max-width:1000px){.lvl1{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.lvl1{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band wrap" id="estrutura" style="padding-top:20px">
+  <div class="bom" role="figure" aria-label="Árvore de composição das competências">
+    <div class="bomhead"><span><strong>Estrutura de produto</strong> · árvore de composição</span><span>Revisão 2026</span></div>
+    <div class="root">
+      <span class="name">Gabriel Dalarosa</span>
+      <span class="desc">Sistemas ERP com regra fiscal, tributária e de produção</span>
+    </div>
+    <div class="lvl1" id="tree"></div>
+    <p class="bomnote muted">Cada componente abaixo é uma frente em que atuo na prática, na indústria, no e-commerce e no desenvolvimento de sistemas.</p>
+  </div>
+</section>
+
+<style>
+.alt{background:var(--panel);border-block:1px solid var(--line)}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,3vw,40px);margin-top:26px}
+.col{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:22px 24px}
+.col p{margin-top:8px;color:var(--slate)}
+.col ul{margin:14px 0 0;padding-left:20px;display:grid;gap:8px}
+.lead{margin-top:10px;max-width:70ch;color:var(--slate);font-size:17px}
+@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band alt" id="ajuda">
+  <div class="wrap">
+    <h2>Como posso ajudar</h2>
+    <p class="lead">O mesmo conhecimento serve a uma equipe que contrata e a uma empresa que precisa colocar a casa em ordem.</p>
+    <div class="two">
+      <div class="col">
+        <h3>Em uma vaga</h3>
+        <p>Levanto requisitos, mapeio processos e parametrizo a parte fiscal e de produção do ERP, fazendo a ponte entre a operação e o desenvolvimento.</p>
+        <ul>
+          <li>Analista de sistemas ERP</li>
+          <li>Consultor de implantação ERP com foco fiscal</li>
+          <li>Analista funcional de sistemas fiscais e de PCP</li>
+        </ul>
+      </div>
+      <div class="col">
+        <h3>Como consultor PJ</h3>
+        <p>Para indústrias, importadoras e e-commerces que precisam de estrutura fiscal, de custos e de sistema.</p>
+        <ul>
+          <li>Estruturação do ERP e cadastros de PCP: árvore de composição e baixa de estoque</li>
+          <li>Migração de ERP</li>
+          <li>Precificação com custo, tributos e taxas de cada canal</li>
+          <li>Escolha de regime tributário e estratégias tributárias</li>
+          <li>Desenho de processos, automações e agentes de IA</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.jobs{list-style:none;margin:26px 0 0;padding:0;border-top:2px solid var(--ink)}
+.job{display:grid;grid-template-columns:150px minmax(0,1fr);gap:6px 28px;padding:20px 0;border-bottom:1px solid var(--line)}
+.when{font-weight:700;white-space:nowrap;font-size:15px}
+.org{color:var(--slate);font-weight:600;margin-top:2px}
+.job p{margin-top:8px;max-width:72ch}
+@media(max-width:600px){.job{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band wrap" id="trajetoria">
+  <h2>Trajetória</h2>
+  <ol class="jobs">
+    <li class="job">
+      <span class="when">nov/2024 – atual</span>
+      <div><h3>Consultor PJ: fiscal, tributário, PCP e precificação</h3><div class="org">Delos Indústria de Alimentos</div>
+      <p>Cadastros do PCP no sistema (árvore de composição e baixa de estoque), estrutura do sistema de gestão, precificação dos produtos, regime tributário e estratégias tributárias.</p></div>
+    </li>
+    <li class="job">
+      <span class="when">2022 – atual</span>
+      <div><h3>Diretor de Operações e sócio</h3><div class="org">Haerroc Importação e Distribuição · E-Commerce RMA Solutions (até nov/2026)</div>
+      <p>Respondo por fiscal, financeiro, precificação e operação de uma importadora e e-commerce de hardware: regimes especiais de importação, Lucro Real, fluxo de caixa, conciliação bancária, marketplaces e fulfillment, além do pós-venda da marca: atendimento, garantia e recondicionamento de produtos. Divido a TI, com foco no desenho de processos para o desenvolvimento de sistemas e na migração de ERP.</p></div>
+    </li>
+    <li class="job">
+      <span class="when">out/2019 – atual</span>
+      <div><h3>Proprietário</h3><div class="org">Upflow · Contanota</div>
+      <p>Empresa de software à frente do Contanota, sistema web de emissão de NF-e e NFS-e para MEI e Simples Nacional, desenvolvido em parceria. Credenciada como fornecedora de software fiscal na Receita Estadual do Paraná, com primeiros clientes testando o protótipo.</p></div>
+    </li>
+    <li class="job">
+      <span class="when">nov/2015 – abr/2018</span>
+      <div><h3>Assistente de TI</h3><div class="org">Tomberlin Indústria e Comércio de Móveis</div>
+      <p>Rede, servidor, computadores e impressoras, com suporte aos usuários. No ERP, cadastro de produtos e estruturas e revisão de estoque com o almoxarifado; foi ali que aprendi as rotinas fiscais que aplico hoje.</p></div>
+    </li>
+    <li class="job">
+      <span class="when">até ago/2015</span>
+      <div><h3>Técnico de informática e desenvolvedor de software</h3><div class="org">WT Informática</div>
+      <p>Comecei na manutenção e no suporte em informática e passei a desenvolver sites e sistemas.</p></div>
+    </li>
+  </ol>
+</section>
+
+<style>
+.cn{background:var(--ink);color:var(--bg)}
+.cngrid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.cn .lead{color:color-mix(in srgb,var(--bg) 78%,var(--ink))}
+.facts{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.facts li{border:1px solid color-mix(in srgb,var(--bg) 30%,var(--ink));border-radius:12px;padding:14px 16px;font-weight:600}
+.cn .btn{background:var(--bg);color:var(--ink);border-color:var(--bg)}
+.cn .small{font-size:14px}
+.facts span{display:block;font-weight:500;font-size:14px;color:color-mix(in srgb,var(--bg) 70%,var(--ink));margin-top:2px}
+@media(max-width:760px){.cngrid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band cn" id="contanota">
+  <div class="wrap cngrid">
+    <div>
+      <h2>Contanota</h2>
+      <p class="lead">Sistema web de emissão de NF-e e NFS-e para MEI e empresas do Simples Nacional, com painel para o contador acompanhar os clientes. Desenvolvo em parceria, a partir da rotina fiscal real de uma operação de importação e e-commerce.</p>
+      <div class="btns"><a class="btn" href="https://contanota.com.br" target="_blank" rel="noopener">Conhecer o Contanota</a></div>
+      <p class="small" style="margin-top:8px;opacity:.8">contanota.com.br</p>
+    </div>
+    <ul class="facts">
+      <li>Software fiscal credenciado<span>Cadastro como fornecedor de software na Receita Estadual do Paraná</span></li>
+      <li>Painel do contador<span>Acesso autorizado pela empresa, com registro de quem acessou</span></li>
+      <li>Integração contábil<span>Integração com o sistema Domínio em andamento</span></li>
+      <li>Clientes em teste<span>Primeiros clientes usando o protótipo</span></li>
+    </ul>
+  </div>
+</section>
+
+<style>
+.tools{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 32px;margin-top:26px}
+.tool h3{font-size:16px;color:var(--slate);font-weight:700}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.chips span{border:1.5px solid var(--line);border-radius:999px;padding:6px 12px;font-size:15px;font-weight:600;white-space:nowrap}
+.edu{margin-top:30px;padding-top:18px;border-top:1px solid var(--line)}
+@media(max-width:760px){.tools{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band wrap" id="ferramentas" style="padding-top:8px">
+  <h2>Ferramentas</h2>
+  <div class="tools" id="tools"></div>
+  <div class="edu">
+    <h3>Formação</h3>
+    <p class="muted" style="margin-top:6px">Análise e Desenvolvimento de Sistemas, curso superior de tecnologia na UNIP (incompleto).</p>
+    <h3 style="margin-top:18px">Idiomas</h3>
+    <p class="muted" style="margin-top:6px">Português nativo. Inglês básico a intermediário, para leitura e escrita.</p>
+  </div>
+</section>
+
+<style>
+.contact{background:var(--yel);color:var(--yink)}
+.contact .btn{background:var(--yink);color:#fff;border-color:var(--yink)}
+.contact .btn.ghost{background:transparent;color:var(--yink)}
+.cgrid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:24px 48px;align-items:center}
+.addr{font-weight:800;font-size:clamp(18px,2.2vw,24px);overflow-wrap:anywhere}
+.small{font-size:14px;margin-top:8px}
+footer{font-size:14px}
+@media(max-width:760px){.cgrid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band contact" id="contato">
+  <div class="wrap cgrid">
+    <div>
+      <h2>Vamos conversar</h2>
+      <p style="margin-top:10px;font-size:17px">Sobre uma vaga, um projeto de ERP ou a estrutura fiscal e de custos da sua empresa.</p>
+    </div>
+    <div>
+      <p class="addr">gabriel@upflow.dev.br</p>
+      <div class="btns">
+        <button class="btn" type="button" id="copy">Copiar e-mail</button>
+        <a class="btn ghost" href="https://www.linkedin.com/in/gabrieldalarosa" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+      <p class="small" id="copymsg" aria-live="polite">São José dos Pinhais, PR</p>
+    </div>
+  </div>
+</section>
+<footer class="band wrap muted" style="padding-block:22px">Gabriel Dalarosa · Sistemas ERP, fiscal, tributário e PCP</footer>
+
+<script>
+{
+  const tree=[
+    {n:"1",t:"Fiscal e tributário",p:["ICMS, IPI e PIS/COFINS no Lucro Real","Regime tributário e estratégias","Importação com regimes TTD (SC)","NF-e, CFOP e fechamento contábil"]},
+    {n:"2",t:"PCP e indústria",p:["Árvore de composição (estrutura de produto)","Baixa de estoque na produção","Estrutura do sistema de gestão","Precificação de produtos"]},
+    {n:"3",t:"Desenvolvimento e IA",p:["Python, JavaScript e C#","MySQL, PostgreSQL e MongoDB","Agentes de IA e web scraping","Desenho de processos para sistemas"]},
+    {n:"4",t:"Operação, financeiro e e-commerce",p:["Importação e revenda","DFC e conciliação bancária","Marketplaces, fulfillment e anúncios","Precificação por canal"]}
+  ];
+  const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  document.getElementById("tree").innerHTML=tree.map(c=>`<div class="comp"><div class="n">Item ${esc(c.n)}</div><h3>${esc(c.t)}</h3><ul class="parts">${c.p.map((x,i)=>`<li><b>${esc(c.n)}.${i+1}</b>${esc(x)}</li>`).join("")}</ul></div>`).join("");
+  const tools=[
+    {t:"Programação e dados",c:["Python","JavaScript","TypeScript","Node.js","React","C#","MySQL","PostgreSQL","MongoDB","APIs (Mercado Livre, Bling)","BI","Web scraping"]},
+    {t:"Inteligência artificial",c:["Agentes de IA","Automação de rotinas","Conteúdo de produto com IA"]},
+    {t:"ERP e ecossistema de e-commerce",c:["Tiny ERP (Olist)","Bling","GE Finance","Contanota","Predize","GoBots","Nubimetrics","JoomPulse","Google Ads","Impressoras Zebra"]},
+    {t:"Contábil e planilhas",c:["Domínio","Google Sheets","Excel"]}
+  ];
+  document.getElementById("tools").innerHTML=tools.map(g=>`<div class="tool"><h3>${esc(g.t)}</h3><div class="chips">${g.c.map(x=>`<span>${esc(x)}</span>`).join("")}</div></div>`).join("");
+  const btn=document.getElementById("copy"),msg=document.getElementById("copymsg");
+  btn.addEventListener("click",async()=>{
+    try{await navigator.clipboard.writeText("gabriel@upflow.dev.br");msg.textContent="E-mail copiado."}
+    catch(e){msg.textContent="Não foi possível copiar. Selecione o endereço acima."}
+  });
+}
+</script>
 </body>
 </html>
